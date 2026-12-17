@@ -1,5 +1,10 @@
 # NMRduino GUI changelog
 
+## 3.41
+
+- Packaged Windows installer v1 and Raspberry Pi launcher v12 with their source in the same release. The Windows installer includes the 3.41 portable build for offline use.
+- The GUI version advances to 3.41. Acquisition, processing, device communication and settings are unchanged from 3.40.
+
 ## 3.40
 
 - Fixed delayed Twinleaf CSB console replies. Responses now appear as data arrives, including after a single command. Verified on Raspberry Pi with a Twinleaf CSB R1. See [issue #3](https://github.com/NMRduino/NMRduino-GUI/issues/3).

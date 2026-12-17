@@ -1,0 +1,14 @@
+NMRduino GUI 3.41 and bundled QCustomPlot
+https://github.com/NMRduino/NMRduino-GUI/releases/tag/3.41
+See LICENCE and the headers in src/plots/qcustomplot.h.
+
+Qt 5.15.2, The Qt Company and contributors
+Qt Core, Gui, Widgets, SerialPort, SVG and Windows plugins
+https://download.qt.io/archive/qt/5.15/5.15.2/single/
+
+GCC 8.1.0 runtime libraries, Free Software Foundation and contributors
+libstdc++-6.dll and libgcc_s_seh-1.dll
+https://gcc.gnu.org/releases.html
+
+MinGW-w64 winpthreads (libwinpthread-1.dll)
+https://www.mingw-w64.org/

@@ -1,18 +1,37 @@
-# NMRduino GUI
+# NMRduino GUI 3.41
+
+| Platform | Download | First use |
+| --- | --- | --- |
+| Windows 11 (64-bit) | **[Download Windows installer](https://github.com/NMRduino/NMRduino-GUI/releases/download/3.41/NMRduino-Windows-Installer-v1.exe)** | Run Setup and open **NMRduino** from Start. |
+| Raspberry Pi OS Desktop | **[Download Raspberry Pi installer](https://github.com/NMRduino/NMRduino-GUI/releases/download/3.41/NMRduino-Pi-Installer-v12.zip)** | Extract the ZIP and open **NMRduino launch.sh**. |
+
+Both launchers check for updates. You can keep your installed version.
+
+<details>
+<summary>Portable download, source code and release notes</summary>
+
+- [Windows 3.41 portable ZIP](https://github.com/NMRduino/NMRduino-GUI/releases/download/3.41/nmrduino-3.41-win64.zip)
+- [Release notes and source archives](https://github.com/NMRduino/NMRduino-GUI/releases/tag/3.41) · [SHA-256 checksums](https://github.com/NMRduino/NMRduino-GUI/releases/download/3.41/SHA256SUMS.txt)
+- [Build instructions](docs/build-from-source.md) · [Changelog](CHANGELOG.md)
+- [GUI source](src/) · [Windows launcher](tools/windows/launcher/) · [Raspberry Pi launcher](tools/raspberry-pi/v12/)
+
+</details>
 
 NMRduino GUI is the desktop software for the [NMRduino spectrometer](https://github.com/NMRduino/NMRduino). It includes three tools for running experiments: Spectrum Analyzer, Pulse and Acquire, and Task Scheduler.
 
-## Install on Raspberry Pi
+## Windows 11
 
-1. [Download the Raspberry Pi installer (v12)](tools/raspberry-pi/NMRduino-Pi-Installer-v12.zip?raw=true) and extract the ZIP on your Pi.
+The launcher includes GUI 3.41 for offline installation. Use **NMRduino versions** in Start to switch builds, find a portable installation or restore update reminders. Use the **NMRduino** shortcut for update checks. A version-specific shortcut or the portable executable opens the GUI directly.
+
+For the portable ZIP, choose **Extract All** and open `nmrduino.exe` inside the extracted folder. Keep the DLLs and plugins alongside it. Back up your settings before changing versions.
+
+## Raspberry Pi OS Desktop
+
+1. Extract the Raspberry Pi installer ZIP on your Pi.
 2. Open the extracted folder, double-click **NMRduino launch.sh**, and choose **Execute** if asked.
 3. Choose **Open current version** if your build is detected, or **Download and compile** to install the latest GUI. Click **Continue and open**.
 
 The launcher adds NMRduino to the application menu and checks for GUI updates when you open it. It carries forward your settings and keeps your data and pulse sequences in place. Raspberry Pi OS Desktop is required. If the launcher reports missing GTK packages, install **python3-gi** and **gir1.2-gtk-3.0** using **Add / Remove Software**.
-
-## Windows
-
-**A Windows 11 installer is coming soon.** For now, [download the compiled Windows ZIP (3.37.4)](https://github.com/NMRduino/NMRduino-GUI/releases/download/3.37.4/nmrduino-3.37.4-win64.zip), choose **Extract All**, and double-click **nmrduino.exe** in the extracted folder.
 
 ## Source and releases
 

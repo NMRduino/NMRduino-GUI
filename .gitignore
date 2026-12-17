@@ -71,3 +71,9 @@ __pycache__/
 *.bak
 *.orig
 *.TMP
+
+# Local launcher products
+/tools/windows/launcher/Output/
+/tools/windows/launcher/NMRduinoLauncher.exe
+/tools/windows/launcher/Test.txt
+/tools/windows/launcher/nmrduino-*-win64.zip
